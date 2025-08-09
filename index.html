@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Товары</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Добавить товар</h1>
+
+    <form id="productForm" enctype="multipart/form-data">
+        <input type="file" name="image" required><br>
+        <input type="text" name="title" placeholder="Название" required><br>
+        <textarea name="description" placeholder="Описание" required></textarea><br>
+        <input type="number" name="price" placeholder="Цена" required><br>
+        <button type="submit">Отправить</button>
+    </form>
+
+    <h2>Список товаров</h2>
+    <div id="products"></div>
+
+    <script src="main.js"></script>
+</body>
+</html>
